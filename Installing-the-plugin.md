@@ -1,7 +1,7 @@
 To use my plugin you need to be able to create and use a MYSQL database. This is a service that is easily provided by most server hosts today. However if you are running a local server, you would have to find out a way to run your database on your own. Which can be an issue.
 
 
-1. Find the latest release in https://github.com/Makkuusen/TimingSystem/releases and add it to your /plugins folder.
+1. Find the [latest release](https://github.com/Makkuusen/TimingSystem/releases) and add the .jar file it to your /plugins folder.
 
 2. Make sure you have either WorldEdit or FastAsyncWorldEdit running on your server.
 
