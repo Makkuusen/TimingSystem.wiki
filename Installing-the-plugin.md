@@ -10,6 +10,7 @@ To use my plugin you need to be able to create and use a MYSQL database. This is
 ![QLXVRSU](https://user-images.githubusercontent.com/45494209/197335576-ee19ec82-019c-4ef8-ad64-78beb5968574.png)
 
 4. With the .jar file in /plugins. Start and stop your server to create the /plugins/TimingSystem folder. When this is created go and find the config.yml file. Here you want to fill out the host, port, database, username and password according to the information provided by your server host.
+
 ![LyvLYee](https://user-images.githubusercontent.com/45494209/197335833-65ff25b5-6fa8-41bf-bab9-7660e01e6d23.png)
 
     Here is an example of how the information looks on my server host, your might look a bit different, but the information should still exist.
