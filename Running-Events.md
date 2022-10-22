@@ -54,20 +54,25 @@
 This is how you would create and event with a round of qualification and a final heat.
 
 /event create <name>
+
 /event set track <trackname>
 
 /round create QUALIFYING
+
 /round create FINAL
 
 /event start
 
 /heat create R1-QUALIFYING
+
 /heat create R2-FINAL
 
 (Set the qualifying heat to last 2 minutes)
+
 /heat set timelimit 2m R1Q1
 
 Repeat this for all drivers you want to add.
+
 /heat add <driver> R1Q1
 
 /heat load R1Q1
@@ -81,7 +86,9 @@ Wait for everyone to finish or do /heat finish R1Q1 to force finish the heat.
 /round finish
 
 Set laps to 10 and pits to 1.
+
 /heat set laps 10 R2F1
+
 /heat set pits 1 R2F1
 
 /heat load R2F1
