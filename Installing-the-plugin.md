@@ -17,7 +17,7 @@ To use my plugin you need to be able to create and use a MYSQL database. This is
 
 5. Now start the server again and check if the plugin is working properly. If you have any issues, make sure to contact [support](https://discord.boatlabs.net) on our discord.
 
-6. [OPTIONAL] If you want the leaderboards to work in game, you need to go to the pinned messages of #support in boatlabs discord and download the holographicdisplays-plugin-3.0.0.jar file and add it to your /plugins folder.
+6. [OPTIONAL] If you want the leaderboards to work in game, you need to download [Holographic Displays 3.0.0](https://dev.bukkit.org/projects/holographic-displays/files/4056176/download) and add it to your /plugins folder.
 
 
 
