@@ -1,5 +1,7 @@
-To use my plugin you need to be able to create and use a MYSQL database. This is a service that is easily provided by most server hosts today. However if you are running a local server, you would have to find out a way to run your database on your own. Which can be an issue.
+To use my plugin you need to be able to create and use a MYSQL database. This is a service that is easily provided by most server hosts today. **However if you are running a local server**, you would have to find out a way to run your database on your own, which is not as simple as following this guide.
 
+## Adding database to a server host
+Most minecraft server hosts enables you to create a database for use on your server. The graphical design might be a bit different on your host, but the steps are normally the same.
 
 1. Find the [latest release](https://github.com/Makkuusen/TimingSystem/releases) and add the .jar file it to your /plugins folder.
 
