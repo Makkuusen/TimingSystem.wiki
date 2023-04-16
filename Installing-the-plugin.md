@@ -1,7 +1,9 @@
-To use my plugin you need to be able to create and use a MYSQL database. This is a service that is easily provided by most server hosts today. **However if you are running a local server**, you would have to find out a way to run your database on your own, which is not as simple as following this guide.
+To use my plugin you need to be able to create and use a MYSQL/MariaDB database. This is a service that is easily provided by most server hosts today. **However if you are running a local server**, you would have to find out a way to run your database on your own, which is not included in this guide.
 
 ## Adding database to a server host
 Most minecraft server hosts enables you to create a database for use on your server. The graphical design might be a bit different on your host, but the steps are normally the same.
+
+0. Make sure you are running a [Paper](https://papermc.io) server. Vanilla spigot server is not supported by the plugin.
 
 1. Find the [latest release](https://github.com/Makkuusen/TimingSystem/releases) and add the .jar file it to your /plugins folder.
 
