@@ -5,7 +5,7 @@ To create a track, you start by doing the track create command.
 
 `/track create BOAT <insert track name>`
 
-While executing this command, 2 hidden things will happen. First of all it will take the item you are currently holding and save as GUI item for the /tt menu. Second of all it will save the exact location and rotation for where you get teleported when teleporting to the track. If you messed them up, don't worry as it will be explained how to fix them both later in the guide.
+While executing this command, 2 hidden things will happen. First of all it will take the item you are currently holding and save as GUI item for the /tt menu. Second of all it will save your exact location and rotation as the spawn of the track. If you messed them up, don't worry as it will be explained how to fix them both later in the guide.
 
 > If you get an error, it is most likely because you are not holding an item, or that you didn't put in the type of track with all CAPS as the tab completes suggest.
 
