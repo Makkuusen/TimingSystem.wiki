@@ -54,7 +54,9 @@ Now when you know how to create a region, we can go over what regions you need f
 
 ⚠️IMPORTANT!⚠️ Every region has an index. This number is used to keep track of multiple regions of the same type. When creating the first checkpoint it will create a region with index 1. If you run the same command again it will create a new checkpoint with index 2. If you want to edit previously created checkpoints, you need to specify which index you want to update. To replace the checkpoint with index 2. You do `/t set checkpoint <trackname> +2`. If you want to remove a checkpoint with index 2 you can also do /t set checkpoint <trackname> -2. You can also remove all checkpoints at once by doing `/t set checkpoint <trackname> -all`. Selecting with `+/-<index>` works similar with many types of checkpoints and also track locations which we will cover next.
 
-These are all regions necessary for the track to work. But there are also multiple other regions which I will explain below.
+These are all regions necessary for the track to work. However, it will still not start a timer if you try to go over the start. This is because the track is closed by default. However if you wanna test to see if it works, you can do `/s override` to allow you to test tracks that are closed.
+
+But there is also multiple other regions which I will continue to explain below. 
 
 3. RESET. The reset region is a forbidden region where the players will be instantly be reset. If you have a track where you can easily fly off, and not get back up on the track. It is a great idea to put a reset region so the players falls down into it when they go off. Default in time trial, drivers entering a reset region will be reset completely and have to start the track from the beginning. During a race, a driver that hits a reset region will be teleported back to their last passed checkpoint. `/track set resetregion <trackname>`
 
