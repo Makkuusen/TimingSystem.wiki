@@ -66,13 +66,13 @@ But there is also multiple other regions which I will continue to explain below.
 
 6. LAGSTART and LAGEND. These are regions used to prevent people from getting lagged times during timetrials. Explination on how to set them up is not available yet.*
 
-> Bonus! To keep track of all regions your track has defined, /t regions <trackname> will list them all. By clicking the region you will also be teleported to its location.
+> Bonus! To keep track of all regions your track has defined, `/t regions <trackname>` will list them all. By clicking the region you will also be teleported to its location.
 
 ## Setting up your track locations.
 
 Each track currently has 4 different type of locations available to use. 
 
-1. Track spawn. This is the location you teleport to when you do /tt <trackname>. This should be located on the ice, but as far back from the start/finish that is possible to let people reach speed before passing the start line. To set the location you place yourself where you want it to be, and look at direction you want people to spawn in. Then you execute `/t set spawn <track>` to save the spawn location.
+1. Track spawn. This is the location you teleport to when you do `/tt <trackname>`. This should be located on the ice, but as far back from the start/finish that is possible to let people reach speed before passing the start line. To set the location you place yourself where you want it to be, and look at direction you want people to spawn in. Then you execute `/t set spawn <track>` to save the spawn location.
 
 2. Leaderboard. If you have holographic displays set up you can specify where to put a leaderboard with `/t set leaderboard <track>`. You can add multiple leaderboards for each track.
 
