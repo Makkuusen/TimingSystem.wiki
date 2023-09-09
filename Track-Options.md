@@ -4,7 +4,7 @@ Options can be added by `/t options <track> +/-flag(s)`. Real examples below.
 
 ```
 /t options Newbie +b
-/t options Newbie +bcir
+/t options Newbie +bc
 /t options Newbie -bc.
 ```
 
@@ -21,8 +21,6 @@ List of track options and what they do.
 #### Boat:
 
 *  b = Makes the timer stop when leaving a vehicle during a timetrial. Option is default for all boat tracks. Used to avoid cheating by leaving boat and getting a new one.
-*  r = Enables BoatUtils stepup function. Used to go up blocks without water elevators and is usually added to rally tracks.
-*  i = Enables BoatUtils slippery function. Used to go on any block, just like it was ice.
 
 #### Parkour:
 
