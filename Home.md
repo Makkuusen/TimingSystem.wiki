@@ -8,7 +8,7 @@ Track Building Guides:
 - [Setting Up a Boat Racing Track]() (Coming Soon)
 
 Want to learn about how to run races and events? Then these are for you:
-- [Running Events and Races]() (Coming Soon)
+- [Running Events and Races](https://github.com/Makkuusen/TimingSystem/wiki/Running-Events)
 
 Advanced TimingSystem Guides:
 - [The TT Menu]() (Coming Soon)
