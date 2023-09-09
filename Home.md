@@ -12,3 +12,4 @@ Want to learn about how to run races and events? Then these are for you:
 
 Advanced TimingSystem Guides:
 - [The TT Menu]() (Coming Soon)
+- [Track Options](https://github.com/Makkuusen/TimingSystem/wiki/Track-Options)
