@@ -1,7 +1,7 @@
 ### Welcome to the TimingSystem wiki! 
 
 Looking to install TimingSystem onto a server? Check out these guides:
-- [Installing the Plugin (Server Host)]()  (Coming Soon)
+- [Installing the Plugin (Server Host)](https://github.com/Makkuusen/TimingSystem/wiki/Installing-the-plugin)
 - [Creating a TimingSystem Test Server (LocalHost)]() (Coming Soon)
 
 Track Building Guides:
