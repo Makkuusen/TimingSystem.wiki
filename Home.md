@@ -1,6 +1,7 @@
 ## Welcome to the TimingSystem wiki! 
 ### For Everyone -> 
 - [Time Trailing]() **(Coming Soon)**
+- [Navigating TimeTrail Menu](https://github.com/Makkuusen/TimingSystem/wiki/Navigating-The-TT-Menu)
 - [TT Sessions]() **(Coming Soon)**
 - [The Settings Menu]() **(Coming Soon)**
 ### For Track Builders -> 
