@@ -4,7 +4,7 @@
 - [TT Sessions]() **(Coming Soon)**
 - [The Settings Menu]() **(Coming Soon)**
 ### For Track Builders -> 
-- [Creating a Boat Racing Track](https://github.com/Makkuusen/TimingSystem/wiki/Setting-up-a-Boat-Racing-Track) 
+- [Creating a Boat Racing Track](https://github.com/Makkuusen/TimingSystem/wiki/Creating-a-Boat-Racing-Track) 
 - [Track Options](https://github.com/Makkuusen/TimingSystem/wiki/Track-Options)
 ### For Server Admins -> 
 - [Installing TimingSystem](https://github.com/Makkuusen/TimingSystem/wiki/Installing-the-plugin)
