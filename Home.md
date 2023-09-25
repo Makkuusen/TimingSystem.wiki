@@ -2,7 +2,7 @@
 ### For Everyone -> 
 - [Time Trailing]() **(Coming Soon)**
 - [Navigating TimeTrail Menu](https://github.com/Makkuusen/TimingSystem/wiki/Navigating-The-TT-Menu)
-- [TT Sessions]() **(Coming Soon)**
+- [TT Sessions](https://github.com/Makkuusen/TimingSystem/wiki/TT-Sessions)
 - [The Settings Menu]() **(Coming Soon)**
 ### For Track Builders -> 
 - [Creating a Boat Racing Track](https://github.com/Makkuusen/TimingSystem/wiki/Creating-a-Boat-Racing-Track) 
