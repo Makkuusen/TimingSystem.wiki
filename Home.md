@@ -11,7 +11,7 @@
 - [Installing TimingSystem](https://github.com/Makkuusen/TimingSystem/wiki/Installing-the-plugin)
 - [TimingSystem Permissions]() **(Coming Soon)**
 - [Running Events and Races](https://github.com/Makkuusen/TimingSystem/wiki/Running-Events)
-- [The Track Menus]() **(Coming Soon)**
+- [The Track Menus](https://github.com/Makkuusen/TimingSystem/wiki/Managing-The-Track-Menus)
 - [TimingSystem Themes]() **(Coming Soon)**
 ### For Developers -> 
 - [Creating a LocalHost TimingSystem Test Server]() **(Coming Soon)**
