@@ -106,6 +106,12 @@ A track will either be in the `timetrial` or `race` mode. By default, a track is
 A track can be set to have a boatutils mode. If the driver has the [OpenBoatUtils](https://github.com/o7Moon/OpenBoatUtils) mod, they will receive a new mode set by the track.
 
 `/track set boatutils [MODE] [TRACK]` *Default Value = vanilla*
+## Finish Tp
+When a driver has finished a finals heat, they will be teleported to a finish tp location.
+
+To set a specific position teleport (eg. Podium): `/track set finishtp <position>`
+
+To set a teleport for non specific finishers (eg. Non-Podium): `/track set finishtp`
 ## GUI Item
 In the `/tt` menu, each track has an associated item. When changing this, you must hold the item in your hand which you want to set the gui item as.
 
