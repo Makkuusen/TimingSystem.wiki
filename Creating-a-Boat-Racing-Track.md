@@ -88,10 +88,11 @@ These are optional, but if used, players will be teleported to one when a qualif
 The name of the track is used in the `/tt` menu and `/tt [TRACK]`.
 
 `/track set name [OLDNAME] [NEWNAME]` 
-## Track Owner
-The owner of a track will have their name displayed with the track in the `/tt` menu.
+## Track Owners
+The owners of a track will have their name displayed with the track in the track menus. 
 
-`/track set owner [TRACK] [PLAYER]` 
+`/track set addowner [TRACK] [PLAYER]` 
+`/track set removeowner [TRACK] [PLAYER]`
 ## Track Open State
 If a track is open, any player can teleport and drive on it, otherwise only admins can teleport to it. Admins can use `/track override` to drive on closed tracks with a timer.
 
