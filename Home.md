@@ -1,4 +1,5 @@
-## Welcome to the TimingSystem wiki! 
+## Welcome to the TimingSystem wiki!
+*Specific to v1.9* 
 ### For Everyone -> 
 - [Time Trailing]() **(Coming Soon)**
 - [Navigating TimeTrail Menu](https://github.com/Makkuusen/TimingSystem/wiki/Navigating-The-TT-Menu)
