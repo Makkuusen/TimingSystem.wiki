@@ -1,7 +1,16 @@
 # TimingSystem permissions
-Each command in TimingSystem has it's own permission node.
+Each command in TimingSystem has it's own permission node to prevent specific users from accessing dangerous commands.
 
-Premade permission packs:
+## Locating Plugin Permissions
+You can find every permission by looking in the permission class files, take the [PermissionEvent.java](https://github.com/Makkuusen/TimingSystem/blob/master/src/main/java/me/makkuusen/timing/system/permissions/PermissionEvent.java) class for example:
+
+![Class Example](https://i.imgur.com/gmKTM69.png)
+
+Notice how the 'base' permission `timingsystem.event.` is always the same here. The list of permissions (lines 4, 19) defines the last part of the permission node. The word is converted to lowercase (example: `START` to `start`) and any `_` characters are converted to `.` (example: `SET_TRACK` to `set.track`).
+
+Currently, all permissions are located in the [Permissions Folder](https://github.com/Makkuusen/TimingSystem/tree/master/src/main/java/me/makkuusen/timing/system/permissions) of the plugin, excluding [Permissions.java](https://github.com/Makkuusen/TimingSystem/blob/master/src/main/java/me/makkuusen/timing/system/permissions/Permissions.java).
+
+## Premade permission packs:
 ```yml
 permissions:
    timingsystem.packs.default:
