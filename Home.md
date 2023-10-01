@@ -1,7 +1,6 @@
 ## Welcome to the TimingSystem wiki!
 *Specific to v1.9* 
 ### For Everyone -> 
-- [Time Trailing]() **(Coming Soon)**
 - [Navigating TimeTrail Menu](https://github.com/Makkuusen/TimingSystem/wiki/Navigating-The-TT-Menu)
 - [TT Sessions](https://github.com/Makkuusen/TimingSystem/wiki/TT-Sessions)
 - [The Settings Menu]() **(Coming Soon)**
@@ -18,4 +17,5 @@
 ### For Developers -> 
 - [Creating a LocalHost TimingSystem Test Server]() **(Coming Soon)**
 - [The TimingSystem API]() **(Coming Soon)**
+- [The QuickRace API]() **(Coming Soon)**
 - [TimingSystem Events]() **(Coming Soon)**
