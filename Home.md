@@ -13,7 +13,4 @@
 - [The Track Menus](https://github.com/Makkuusen/TimingSystem/wiki/Managing-The-Track-Menus)
 - [Track Exchange](https://github.com/Makkuusen/TimingSystem/wiki/Track-Exchange)
 ### For Developers -> 
-- [Creating a LocalHost TimingSystem Test Server]() **(Coming Soon)**
-- [The TimingSystem API]() **(Coming Soon)**
-- [The QuickRace API]() **(Coming Soon)**
-- [TimingSystem Events]() **(Coming Soon)**
+Proper API coming soon hopefully
