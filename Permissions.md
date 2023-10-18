@@ -1,146 +1,326 @@
-# TimingSystem permissions
-Each command in TimingSystem has it's own permission node to prevent specific users from accessing dangerous commands.
+# TimingSystem Permissions
+In TimingSystem, each command comes with its own permission node, all of which begin with the base node `timingsystem.`
 
-## Locating Plugin Permissions
-You can find every permission by looking in the permission class files, take the [PermissionEvent.java](https://github.com/Makkuusen/TimingSystem/blob/master/src/main/java/me/makkuusen/timing/system/permissions/PermissionEvent.java) class for example:
+## Permission Packs
+Permission packs are a pre-made list of permissions that can be given to a player. The packs are as follows:
 
-![Class Example](https://i.imgur.com/gmKTM69.png)
+### Default
+This permission pack is given to all players by default.
 
-Notice how the 'base' permission `timingsystem.event.` is always the same here. The list of permissions (lines 4, 19) defines the last part of the permission node. The word is converted to lowercase (example: `START` to `start`) and any `_` characters are converted to `.` (example: `SET_TRACK` to `set.track`).
-
-Currently, all permissions are located in the [Permissions Folder](https://github.com/Makkuusen/TimingSystem/tree/master/src/main/java/me/makkuusen/timing/system/permissions) of the plugin, excluding [Permissions.java](https://github.com/Makkuusen/TimingSystem/blob/master/src/main/java/me/makkuusen/timing/system/permissions/Permissions.java).
-
-## Premade permission packs:
-```yml
-permissions:
-   timingsystem.packs.default:
-      description: Default commands for all players
-      default: true
-      children:
-         timingsystem.track.view.mytimes: true
-         timingsystem.track.session.timetrail: true
-         timingsystem.track.view.times: true
-         timingsystem.settings: true
-         timingsystem.boat: true
-         timingsystem.reset: true
-         timingsystem.timetrail.menu: true
-         timingsystem.timetrail.cancel: true
-         timingsystem.timetrail.random: true
-         timingsystem.race.join: true
-         timingsystem.race.leave: true
-         timingsystem.event.select: true
-         timingsystem.event.spectate: true
-         timingsystem.event.info: true
-         timingsystem.event.sign: true
-         timingsystem.event.reserve: true
-         timingsystem.event.listsigns: true
-         timingsystem.event.list: true
-         timingsystem.round.info: true
-         timingsystem.round.list: true
-         timingsystem.round.results: true
-         timingsystem.heat.info: true
-         timingsystem.heat.list: true
-         timingsystem.heat.results: true
-         timingsystem.heat.quit: true
-
-   timingsystem.packs.trackbuilder:
-      description: Player has the tools to build a track
-      default: false
-      children:
-         timingsystem.packs.default: true
-         timingsystem.track.session.edit: true
-         timingsystem.track.create: true
-         timingsystem.track.info: true
-         timingsystem.track.view.regions: true
-         timingsystem.track.view.locations: true
-         timingsystem.track.view.options: true
-         timingsystem.track.set.finishtp: true
-         timingsystem.track.set.mode: true
-         timingsystem.track.set.boatutilsmode: true
-         timingsystem.track.set.name: true
-         timingsystem.track.set.item: true
-         timingsystem.track.set.region.start: true
-         timingsystem.track.set.region.end: true
-         timingsystem.track.set.region.pit: true
-         timingsystem.track.set.region.inpit: true
-         timingsystem.track.set.region.reset: true
-         timingsystem.track.set.region.lagstart: true
-         timingsystem.track.set.region.lagend: true
-         timingsystem.track.set.region.checkpoint: true
-         timingsystem.track.set.location.spawn: true
-         timingsystem.track.set.location.leaderboard: true
-         timingsystem.track.set.location.grid: true
-         timingsystem.track.set.location.qualigrid: true
-
-   timingsystem.packs.trackadmin:
-      description: Player has all track commands
-      default: op
-      children:
-         timingsystem.packs.trackbuilder: true
-         timingsystem.track.here: true
-         timingsystem.track.menu: true
-         timingsystem.track.move: true
-         timingsystem.track.tp: true
-         timingsystem.track.view.here: true
-         timingsystem.track.view.alltimes: true
-         timingsystem.track.reload: true
-         timingsystem.track.delete.track: true
-         timingsystem.track.delete.besttime: true
-         timingsystem.track.delete.alltimes: true
-         timingsystem.track.updateleaderboards: true
-         timingsystem.track.set.open: true
-         timingsystem.track.set.weight: true
-         timingsystem.track.set.tag: true
-         timingsystem.track.set.type: true
-         timingsystem.track.set.owner: true
-
-   timingsystem.packs.racehoster:
-      description: Player has the tools to host quick races
-      default: false
-      children:
-         timingsystem.race.create: true
-         timingsystem.race.start: true
-         timingsystem.race.end: true
-
-   timingsystem.packs.eventhoster:
-      description: Player has the tools to host events
-      default: false
-      children:
-         timingsystem.packs.default: true
-         timingsystem.event.start: true
-         timingsystem.event.finish: true
-         timingsystem.event.set.track: true
-         timingsystem.event.set.signs: true
-         timingsystem.event.signothers: true
-         timingsystem.event.clicktosign: true
-         timingsystem.event.clicktoreserve: true
-         timingsystem.round.create: true
-         timingsystem.round.delete: true
-         timingsystem.round.finish: true
-         timingsystem.fillheats: true
-         timingsystem.removedrivers: true
-         timingsystem.heat.start: true
-         timingsystem.heat.finish: true
-         timingsystem.heat.load: true
-         timingsystem.heat.reset: true
-         timingsystem.heat.remove: true
-         timingsystem.heat.create: true
-         timingsystem.heat.set.laps: true
-         timingsystem.heat.set.pits: true
-         timingsystem.heat.set.startdelay: true
-         timingsystem.heat.set.timelimit: true
-         timingsystem.heat.set.maxdrivers: true
-         timingsystem.heat.set.setdriverposition: true
-         timingsystem.heat.set.reversegrid: true
-         timingsystem.heat.sort.tt: true
-         timingsystem.heat.sort.random: true
-
-   timingsystem.packs.eventadmin:
-      description: Player has access to all event related commands
-      default: op
-      children:
-         timingsystem.packs.eventhoster: true
-         timingsystem.packs.racehoster: true
-         timingsystem.event.delete: true
-
+Permission node: `timingsystem.packs.default`.
 ```
+timingsystem.track.view.mytimes
+timingsystem.track.session.timetrail
+timingsystem.track.view.times
+timingsystem.settings
+timingsystem.boat
+timingsystem.reset
+timingsystem.timetrail.menu
+timingsystem.timetrail.cancel
+timingsystem.timetrail.random
+timingsystem.race.join
+timingsystem.race.leave
+timingsystem.event.select
+timingsystem.event.spectate
+timingsystem.event.info
+timingsystem.event.sign
+timingsystem.event.reserve
+timingsystem.event.listsigns
+timingsystem.event.list
+timingsystem.round.info
+timingsystem.round.list
+timingsystem.round.results
+timingsystem.heat.info
+timingsystem.heat.list
+timingsystem.heat.results
+timingsystem.heat.quit
+```
+
+### Track Builder
+Extends `Default`.
+
+Permission node: `timingsystem.packs.trackbuilder`.
+```
+timingsystem.packs.default
+timingsystem.track.session.edit
+timingsystem.track.create
+timingsystem.track.info
+timingsystem.track.view.regions
+timingsystem.track.view.locations
+timingsystem.track.view.options
+timingsystem.track.set.finishtp
+timingsystem.track.set.mode
+timingsystem.track.set.boatutilsmode
+timingsystem.track.set.name
+timingsystem.track.set.item
+timingsystem.track.set.region.start
+timingsystem.track.set.region.end
+timingsystem.track.set.region.pit
+timingsystem.track.set.region.inpit
+timingsystem.track.set.region.reset
+timingsystem.track.set.region.lagstart
+timingsystem.track.set.region.lagend
+timingsystem.track.set.region.checkpoint
+timingsystem.track.set.location.spawn
+timingsystem.track.set.location.leaderboard
+timingsystem.track.set.location.grid
+timingsystem.track.set.location.qualigrid
+```
+
+### Track Admin
+This permission pack is given to OPed players by default. Extends `Track Builder`.
+
+Permission node: `timingsystem.packs.trackadmin`.
+```
+timingsystem.track.view.mytimes
+timingsystem.track.session.timetrail
+timingsystem.track.view.times
+timingsystem.settings
+timingsystem.boat
+timingsystem.reset
+timingsystem.timetrail.menu
+timingsystem.timetrail.cancel
+timingsystem.timetrail.random
+timingsystem.race.join
+timingsystem.race.leave
+timingsystem.event.select
+timingsystem.event.spectate
+timingsystem.event.info
+timingsystem.event.sign
+timingsystem.event.reserve
+timingsystem.event.listsigns
+timingsystem.event.list
+timingsystem.round.info
+timingsystem.round.list
+timingsystem.round.results
+timingsystem.heat.info
+timingsystem.heat.list
+timingsystem.heat.results
+timingsystem.heat.quit
+```
+
+### Race Hoster
+Extends `Default`.
+
+Permission node: `timingsystem.packs.racehoster`.
+```
+timingsystem.race.create
+timingsystem.race.start
+timingsystem.race.end
+```
+
+### Event Hoster
+Extends `Default`.
+
+Permission node: `timingsystem.packs.eventhoster`.
+```
+timingsystem.packs.default
+timingsystem.packs.create
+timingsystem.event.start
+timingsystem.event.finish
+timingsystem.event.set.track
+timingsystem.event.set.signs
+timingsystem.event.signothers
+timingsystem.event.broadcast.clicktosign
+timingsystem.event.broadcast.clicktoreserve
+timingsystem.round.create
+timingsystem.round.delete
+timingsystem.round.finish
+timingsystem.round.fillheats
+timingsystem.round.removedrivers
+timingsystem.heat.start
+timingsystem.heat.finish
+timingsystem.heat.load
+timingsystem.heat.reset
+timingsystem.heat.remove
+timingsystem.heat.create
+timingsystem.heat.set.laps
+timingsystem.heat.set.pits
+timingsystem.heat.set.startdelay
+timingsystem.heat.set.timelimit
+timingsystem.heat.set.maxdrivers
+timingsystem.heat.set.setdriverposition
+timingsystem.heat.set.reversegrid
+timingsystem.heat.sort.tt
+timingsystem.heat.sort.random
+```
+
+### Event Admin
+This permission pack is given to all OPed players by default. Extends `Event Hoster` and `Race Hoster`.
+
+Permission node: `timingsystem.packs.eventadmin`.
+```
+timingsystem.packs.eventhoster
+timingsystem.packs.racehoster
+timingsystem.event.delete
+```
+
+### Admin
+This permission pack is given to all OPed players by default. Extends `Event Admin` and `Track Admin`.
+
+Permission node: `timingsystem.packs.admin`.
+```
+timingsystem.packs.eventadmin
+timingsystem.packs.trackadmin
+```
+
+## All Permission Nodes
+Below is a list of all permission nodes as of v1.9.
+
+### General Permissions
+```
+timingsystem.reset
+
+timingsystem.boat
+timingsystem.boat.mode
+
+timingsystem.settings
+timingsystem.settings.override
+
+timingsystem.tag.create
+timingsystem.tag.delete
+timingsystem.tag.set.color
+timingsystem.tag.set.item
+timingsystem.tag.set.weight
+
+timingsystem.scoreboard.set.maxrows
+timingsystem.scoreboard.set.interval
+
+timingsystem.color.set.named
+timingsystem.color.set.hex
+```
+
+### Time Trail Permissions
+```
+timingsystem.timetrail.menu
+timingsystem.timetrail.cancel
+timingsystem.timetrail.random
+```
+
+### Track Permissions
+```
+timingsystem.track.menu
+timingsystem.track.move
+timingsystem.track.tp
+timingsystem.track.create
+timingsystem.track.info
+timingsystem.track.reload
+timingsystem.track.updateleaderboards
+
+timingsystem.track.view.regions
+timingsystem.track.view.locations
+timingsystem.track.view.here
+timingsystem.track.view.options
+timingsystem.track.view.mytimes
+timingsystem.track.view.times
+timingsystem.track.view.alltimes
+timingsystem.track.view.playerstats
+
+timingsystem.track.delete.track
+timingsystem.track.delete.besttime
+timingsystem.track.delete.alltimes
+
+timingsystem.track.set.finishtp
+timingsystem.track.set.open
+timingsystem.track.set.weight
+timingsystem.track.set.tag
+timingsystem.track.set.type
+timingsystem.track.set.mode
+timingsystem.track.set.boatutilsmode
+timingsystem.track.set.contributors
+timingsystem.track.set.name
+timingsystem.track.set.item
+timingsystem.track.set.owner
+timingsystem.track.set.region.start
+timingsystem.track.set.region.end
+timingsystem.track.set.region.pit
+timingsystem.track.set.region.inpit
+timingsystem.track.set.region.reset
+timingsystem.track.set.region.lagstart
+timingsystem.track.set.region.lagend
+timingsystem.track.set.region.checkpoint
+timingsystem.track.set.location.spawn
+timingsystem.track.set.location.leaderboard
+timingsystem.track.set.location.grid
+timingsystem.track.set.location.qualigrid
+```
+
+### Track Exchange Permissions
+```
+timingsystem.trackexchange.cut
+timingsystem.trackexchange.copy
+timingsystem.trackexchange.paste
+```
+
+### Event Permissions
+```
+timingsystem.event.list
+timingsystem.event.info
+timingsystem.event.start
+timingsystem.event.finish
+timingsystem.event.create
+timingsystem.event.delete
+timingsystem.event.select
+timingsystem.event.spectate
+timingsystem.event.sign
+timingsystem.event.signothers
+timingsystem.event.listsigns
+timingsystem.event.reserve
+
+timingsystem.event.set.track
+timingsystem.event.set.signs
+
+timingsystem.event.broadcast.clicktosign
+timingsystem.event.broadcast.clicktoreserve
+```
+
+### Round Permissions
+```
+timingsystem.round.info
+timingsystem.round.list
+timingsystem.round.results
+timingsystem.round.create
+timingsystem.round.finish
+timingsystem.round.delete
+timingsystem.round.fillheats
+timingsystem.round.removedrivers
+```
+
+### Heat Permissions
+```
+timingsystem.heat.quit
+timingsystem.heat.list
+timingsystem.heat.info
+timingsystem.heat.results
+timingsystem.heat.start
+timingsystem.heat.finish
+timingsystem.heat.load
+timingsystem.heat.reset
+timingsystem.heat.remove
+timingsystem.heat.create
+timingsystem.heat.removedriver
+
+timingsystem.heat.set.laps
+timingsystem.heat.set.pits
+timingsystem.heat.set.startdelay
+timingsystem.heat.set.timelimit
+timingsystem.heat.set.maxdrivers
+timingsystem.heat.set.driverposition
+timingsystem.heat.set.reversegrid
+
+timingsystem.heat.add.driver
+timingsystem.heat.add.all
+
+timingsystem.heat.sort.tt
+timingsystem.heat.sort.random
+```
+
+### Race Permissions
+```
+timingsystem.race.join
+timingsystem.race.leave
+timingsystem.race.create
+timingsystem.race.start
+timingsystem.race.end
+```
+
