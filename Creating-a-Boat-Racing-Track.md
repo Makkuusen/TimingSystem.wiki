@@ -91,8 +91,12 @@ The name of the track is used in the `/tt` menu and `/tt [TRACK]`.
 ## Track Owners
 The owners of a track will have their name displayed with the track in the track menus. 
 
-`/track set addowner [TRACK] [PLAYER]` 
-`/track set removeowner [TRACK] [PLAYER]`
+`/track set owner [TRACK] [PLAYER]` 
+## Track Contributors
+Track contributors can have their name added to the track. No special permissions are granted to them. There may be multiple contributors per track.
+
+`/t set contributors add [TRACK] [PLAYER]`
+`/t set contributors remove [TRACK] [PLAYER]`
 ## Track Open State
 If a track is open, any player can teleport and drive on it, otherwise only admins can teleport to it. Admins can use `/track override` to drive on closed tracks with a timer.
 
@@ -127,7 +131,7 @@ Tags are used by the Track Menu to filter tracks.
 `/track set tag [TRACK] [+|-] [TAG]` *Default Value = 100*
 
 ## Track Options
-Learn about track options [here]()
+Learn about track options [here](https://github.com/Makkuusen/TimingSystem/wiki/Track-Options)
 
 ***
 
