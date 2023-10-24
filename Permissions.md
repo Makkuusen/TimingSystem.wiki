@@ -10,14 +10,14 @@ This permission pack is given to all players by default.
 Permission node: `timingsystem.packs.default`.
 ```
 timingsystem.track.view.mytimes
-timingsystem.track.session.timetrail
+timingsystem.track.session.timetrial
 timingsystem.track.view.times
 timingsystem.settings
 timingsystem.boat
 timingsystem.reset
-timingsystem.timetrail.menu
-timingsystem.timetrail.cancel
-timingsystem.timetrail.random
+timingsystem.timetrial.menu
+timingsystem.timetrial.cancel
+timingsystem.timetrial.random
 timingsystem.race.join
 timingsystem.race.leave
 timingsystem.event.select
@@ -73,14 +73,14 @@ This permission pack is given to OPed players by default. Extends `Track Builder
 Permission node: `timingsystem.packs.trackadmin`.
 ```
 timingsystem.track.view.mytimes
-timingsystem.track.session.timetrail
+timingsystem.track.session.timetrial
 timingsystem.track.view.times
 timingsystem.settings
 timingsystem.boat
 timingsystem.reset
-timingsystem.timetrail.menu
-timingsystem.timetrail.cancel
-timingsystem.timetrail.random
+timingsystem.timetrial.menu
+timingsystem.timetrial.cancel
+timingsystem.timetrial.random
 timingsystem.race.join
 timingsystem.race.leave
 timingsystem.event.select
@@ -192,9 +192,9 @@ timingsystem.color.set.hex
 
 ### Time Trail Permissions
 ```
-timingsystem.timetrail.menu
-timingsystem.timetrail.cancel
-timingsystem.timetrail.random
+timingsystem.timetrial.menu
+timingsystem.timetrial.cancel
+timingsystem.timetrial.random
 ```
 
 ### Track Permissions
