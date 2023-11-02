@@ -13,4 +13,5 @@
 - [The Track Menus](https://github.com/Makkuusen/TimingSystem/wiki/Managing-The-Track-Menus)
 - [Track Exchange](https://github.com/Makkuusen/TimingSystem/wiki/Track-Exchange)
 ### For Developers -> 
-Proper API coming soon hopefully
+Proper API coming soon hopefully :pray:
+- [Implementing TimingSystem](https://github.com/Makkuusen/TimingSystem/wiki/Implementing-TimingSystem-into-a-Plugin)
