@@ -14,6 +14,8 @@ A TrackExchange Track can be created for export purposes. You should have a Worl
 After running the command, a .zip file will be created as `/plugins/timingsystem/tracks/<track>.zip`
 
 ### Creating a Track from TrackExchange (Import):
+:warning: **Track Imports cannot be undone!**
+
 Tracks can only be imported from a .zip file in the `/plugins/timingsystem/tracks/` directory. Running the following command will paste the track to your current location:
 
 `/trackexchange paste <file> [newname]`
