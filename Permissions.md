@@ -115,7 +115,7 @@ Extends `Default`.
 Permission node: `timingsystem.packs.eventhoster`.
 ```
 timingsystem.packs.default
-timingsystem.packs.create
+timingsystem.event.create
 timingsystem.event.start
 timingsystem.event.finish
 timingsystem.event.set.track
