@@ -43,7 +43,7 @@ An EndRegion is used to finish a player's time on a track.
 ## Pit Region
 A PitRegion defines where the player must drive to add a pit.
 
-`/pit set pitregion [TRACK] [INDEX]`
+`/track set pitregion [TRACK] [INDEX]`
 ## InPit Region
 An InPitRegion is used to notify the race scoreboard that a player is currently in a pit.
 
@@ -65,7 +65,7 @@ They should be set up so that a driver passes through the LagStart region and pa
 ⚠️ After setting up regions, be sure to [open](#track-open-state) the track when you're ready.
 
 # Track Locations
-When setting a track location, the track location takes your current position and rotation. These are visible under `/t edit [TRACK]`.
+When setting a track location, the track location takes your current position and rotation. These are visible under `/track edit [TRACK]`.
 ## Track Spawn
 This is the location you teleport to after doing `/tt [TRACK]`. 
 
@@ -95,8 +95,8 @@ The owners of a track will have their name displayed with the track in the track
 ## Track Contributors
 Track contributors can have their name added to the track. No special permissions are granted to them. There may be multiple contributors per track.
 
-`/t set contributors add [TRACK] [PLAYER]`
-`/t set contributors remove [TRACK] [PLAYER]`
+`/track set contributors add [TRACK] [PLAYER]`
+`/track set contributors remove [TRACK] [PLAYER]`
 ## Track Open State
 If a track is open, any player can teleport and drive on it, otherwise only admins can teleport to it. Admins can use `/track override` to drive on closed tracks with a timer.
 
@@ -123,12 +123,12 @@ In the `/tt` menu, each track has an associated item. When changing this, you mu
 ## Track Weight
 Tracks with higher weights will appear at the start of the tt menu. 
 
-`/track set weight [TRACK] [WEIGHT]`
+`/track set weight [TRACK] [WEIGHT]` *Default Value = 100*
 
 ## Track Tags
 Tags are used by the Track Menu to filter tracks.
 
-`/track set tag [TRACK] [+|-] [TAG]` *Default Value = 100*
+`/track set tag [TRACK] [+|-] [TAG]`
 
 ## Track Options
 Learn about track options [here](https://github.com/Makkuusen/TimingSystem/wiki/Track-Options)
