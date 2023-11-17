@@ -5,7 +5,7 @@ The TimeTrail menu (`/tt`) only displays open tracks.
 The Track menu (`/t`) is an admin-only command which displays all tracks, regardless of their open state.
 # Managing the Track Menu
 ## Track Weights 
-Each track in the Track Menu has a [weight](https://github.com/Pigalala/TimingSystem/wiki/Creating-a-Boat-Track#track-weight). Tracks with higher weights are displayed first in the Track Menu, whereas lower weights are displayed last.
+Each track in the Track Menu has a [weight](https://github.com/Makkuusen/TimingSystem/wiki/Creating-a-Boat-Racing-Track#track-weight). Tracks with higher weights are displayed first in the Track Menu, whereas lower weights are displayed last.
 
 ## Track Tags
 Tags are used by the Tracks Menu to filter out tracks. For example, you could have a seperate tag for easy, medium and hard tracks.
@@ -20,4 +20,4 @@ Set a weight for the tag with `/timingsystem tag weight [TAG] [WEIGHT]`. The def
 
 Delete a tag with `/timingsystem tag delete [TAG]`.
 
-Learn how to give a track some fancy tags [here](https://github.com/Pigalala/TimingSystem/wiki/Creating-a-Boat-Track#track-tags)
+Learn how to give a track some fancy tags [here](https://github.com/Makkuusen/TimingSystem/wiki/Creating-a-Boat-Racing-Track#track-tags)
