@@ -72,31 +72,23 @@ This permission pack is given to OPed players by default. Extends `Track Builder
 
 Permission node: `timingsystem.packs.trackadmin`.
 ```
-timingsystem.track.view.mytimes
-timingsystem.track.session.timetrial
-timingsystem.track.view.times
-timingsystem.settings
-timingsystem.boat
-timingsystem.reset
-timingsystem.timetrial.menu
-timingsystem.timetrial.cancel
-timingsystem.timetrial.random
-timingsystem.race.join
-timingsystem.race.leave
-timingsystem.event.select
-timingsystem.event.spectate
-timingsystem.event.info
-timingsystem.event.sign
-timingsystem.event.reserve
-timingsystem.event.listsigns
-timingsystem.event.list
-timingsystem.round.info
-timingsystem.round.list
-timingsystem.round.results
-timingsystem.heat.info
-timingsystem.heat.list
-timingsystem.heat.results
-timingsystem.heat.quit
+timingsystem.packs.trackbuilder: true
+timingsystem.track.here: true
+timingsystem.track.menu: true
+timingsystem.track.move: true
+timingsystem.track.tp: true
+timingsystem.track.view.here: true
+timingsystem.track.view.alltimes: true
+timingsystem.track.reload: true
+timingsystem.track.delete.track: true
+timingsystem.track.delete.besttime: true
+timingsystem.track.delete.alltimes: true
+timingsystem.track.updateleaderboards: true
+timingsystem.track.set.open: true
+timingsystem.track.set.tag: true
+timingsystem.track.set.type: true
+timingsystem.track.set.owner: true
+timingsystem.track.set.contributors: true
 ```
 
 ### Race Hoster
