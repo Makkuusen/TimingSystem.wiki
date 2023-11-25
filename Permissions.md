@@ -182,7 +182,7 @@ timingsystem.color.set.named
 timingsystem.color.set.hex
 ```
 
-### Time Trail Permissions
+### Time Trial Permissions
 ```
 timingsystem.timetrial.menu
 timingsystem.timetrial.cancel
