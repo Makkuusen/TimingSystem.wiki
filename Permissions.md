@@ -237,13 +237,6 @@ timingsystem.track.set.location.grid
 timingsystem.track.set.location.qualigrid
 ```
 
-### Track Exchange Permissions
-```
-timingsystem.trackexchange.cut
-timingsystem.trackexchange.copy
-timingsystem.trackexchange.paste
-```
-
 ### Event Permissions
 ```
 timingsystem.event.list
