@@ -12,6 +12,7 @@ Permission node: `timingsystem.packs.default`.
 timingsystem.track.view.mytimes
 timingsystem.track.session.timetrial
 timingsystem.track.view.times
+timingsystem.track.info
 timingsystem.settings
 timingsystem.boat
 timingsystem.reset
@@ -42,29 +43,17 @@ Extends `Default`.
 Permission node: `timingsystem.packs.trackbuilder`.
 ```
 timingsystem.packs.default
-timingsystem.track.session.edit
-timingsystem.track.create
-timingsystem.track.info
 timingsystem.track.view.regions
 timingsystem.track.view.locations
-timingsystem.track.view.options
-timingsystem.track.set.finishtp
-timingsystem.track.set.mode
-timingsystem.track.set.boatutilsmode
-timingsystem.track.set.name
-timingsystem.track.set.item
-timingsystem.track.set.region.start
-timingsystem.track.set.region.end
-timingsystem.track.set.region.pit
-timingsystem.track.set.region.inpit
-timingsystem.track.set.region.reset
-timingsystem.track.set.region.lagstart
-timingsystem.track.set.region.lagend
-timingsystem.track.set.region.checkpoint
-timingsystem.track.set.location.spawn
-timingsystem.track.set.location.leaderboard
-timingsystem.track.set.location.grid
-timingsystem.track.set.location.qualigrid
+timingsystem.trackedit.info
+timingsystem.trackedit.create
+timingsystem.trackedit.view
+timingsystem.trackedit.options
+timingsystem.trackedit.boatutilsmode
+timingsystem.trackedit.name
+timingsystem.trackedit.item
+timingsystem.trackedit.region
+timingsystem.trackedit.location
 ```
 
 ### Track Admin
@@ -72,23 +61,25 @@ This permission pack is given to OPed players by default. Extends `Track Builder
 
 Permission node: `timingsystem.packs.trackadmin`.
 ```
-timingsystem.packs.trackbuilder: true
-timingsystem.track.here: true
-timingsystem.track.menu: true
-timingsystem.track.move: true
-timingsystem.track.tp: true
-timingsystem.track.view.here: true
-timingsystem.track.view.alltimes: true
-timingsystem.track.reload: true
-timingsystem.track.delete.track: true
-timingsystem.track.delete.besttime: true
-timingsystem.track.delete.alltimes: true
-timingsystem.track.updateleaderboards: true
-timingsystem.track.set.open: true
-timingsystem.track.set.tag: true
-timingsystem.track.set.type: true
-timingsystem.track.set.owner: true
-timingsystem.track.set.contributors: true
+timingsystem.packs.trackbuilder
+timingsystem.track.here
+timingsystem.track.menu
+timingsystem.track.tp
+timingsystem.track.view.here
+timingsystem.track.view.alltimes
+timingsystem.track.reload
+timingsystem.track.delete.besttime
+timingsystem.track.delete.alltimes
+timingsystem.track.updateleaderboards
+timingsystem.trackedit.delete.track
+timingsystem.trackedit.move
+timingsystem.trackedit.open
+timingsystem.trackedit.timetrial
+timingsystem.trackedit.weight
+timingsystem.trackedit.tag
+timingsystem.trackedit.type
+timingsystem.trackedit.owner
+timingsystem.trackedit.contributors
 ```
 
 ### Race Hoster
@@ -135,6 +126,7 @@ timingsystem.heat.set.setdriverposition
 timingsystem.heat.set.reversegrid
 timingsystem.heat.sort.tt
 timingsystem.heat.sort.random
+timingsystem.shortname.others
 ```
 
 ### Event Admin
@@ -167,6 +159,7 @@ timingsystem.boat
 timingsystem.boat.mode
 
 timingsystem.settings
+timingsystem.settings.shortname
 timingsystem.settings.override
 
 timingsystem.tag.create
@@ -174,6 +167,8 @@ timingsystem.tag.delete
 timingsystem.tag.set.color
 timingsystem.tag.set.item
 timingsystem.tag.set.weight
+
+timingsystem.shortname.others
 
 timingsystem.scoreboard.set.maxrows
 timingsystem.scoreboard.set.interval
@@ -192,9 +187,7 @@ timingsystem.timetrial.random
 ### Track Permissions
 ```
 timingsystem.track.menu
-timingsystem.track.move
 timingsystem.track.tp
-timingsystem.track.create
 timingsystem.track.info
 timingsystem.track.reload
 timingsystem.track.updateleaderboards
@@ -208,33 +201,27 @@ timingsystem.track.view.times
 timingsystem.track.view.alltimes
 timingsystem.track.view.playerstats
 
-timingsystem.track.delete.track
 timingsystem.track.delete.besttime
 timingsystem.track.delete.alltimes
 
-timingsystem.track.set.finishtp
-timingsystem.track.set.open
-timingsystem.track.set.weight
-timingsystem.track.set.tag
-timingsystem.track.set.type
-timingsystem.track.set.mode
-timingsystem.track.set.boatutilsmode
-timingsystem.track.set.contributors
-timingsystem.track.set.name
-timingsystem.track.set.item
-timingsystem.track.set.owner
-timingsystem.track.set.region.start
-timingsystem.track.set.region.end
-timingsystem.track.set.region.pit
-timingsystem.track.set.region.inpit
-timingsystem.track.set.region.reset
-timingsystem.track.set.region.lagstart
-timingsystem.track.set.region.lagend
-timingsystem.track.set.region.checkpoint
-timingsystem.track.set.location.spawn
-timingsystem.track.set.location.leaderboard
-timingsystem.track.set.location.grid
-timingsystem.track.set.location.qualigrid
+timingsystem.trackedit.delete.track
+timingsystem.trackedit.move
+timingsystem.trackedit.open
+timingsystem.trackedit.timetrial
+timingsystem.trackedit.weight
+timingsystem.trackedit.tag
+timingsystem.trackedit.type
+timingsystem.trackedit.owner
+timingsystem.trackedit.contributors
+timingsystem.trackedit.info
+timingsystem.trackedit.create
+timingsystem.trackedit.view
+timingsystem.trackedit.options
+timingsystem.trackedit.boatutilsmode
+timingsystem.trackedit.name
+timingsystem.trackedit.item
+timingsystem.trackedit.region
+timingsystem.trackedit.location
 ```
 
 ### Event Permissions
