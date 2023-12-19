@@ -8,7 +8,7 @@
 - [Track Options](https://github.com/Makkuusen/TimingSystem/wiki/Track-Options)
 ### For Server Admins -> 
 - [Easy installation of TimingSystem]
-- [Advanced installation of TimingSystem](https://github.com/Makkuusen/TimingSystem/wiki/Installing-the-plugin)
+- [Advanced installation of TimingSystem](https://github.com/Makkuusen/TimingSystem/wiki/Advanced-installation-of-the-plugin)
 - [TimingSystem Permissions](https://github.com/Makkuusen/TimingSystem/wiki/Permissions)
 - [Running Events and Races](https://github.com/Makkuusen/TimingSystem/wiki/Running-Events)
 - [The Track Menus](https://github.com/Makkuusen/TimingSystem/wiki/Managing-The-Track-Menus)
