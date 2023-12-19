@@ -1,4 +1,3 @@
-# Installing TimingSystem with external database
 ## Downloading the Plugin
 To download the plugin, find the [latest release](https://github.com/Makkuusen/TimingSystem/releases) and add the .jar file to your `/plugins` folder. If you were to start the server now, TimingSystem would not activate as you need to also [install the dependencies](#installing-dependencies).
 ## Installing Dependencies
