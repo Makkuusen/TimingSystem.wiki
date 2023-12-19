@@ -1,8 +1,4 @@
-In order to use TimingSystem, you must install the plugin, its dependencies and be able to create and use a MYSQL/MariaDB database. 
-
-If you have issues with any part of the installation process, feel free to contact [support](https://discord.boatlabs.net/) on the BoatLabs discord server.
-
-# Installing TimingSystem
+# Installing TimingSystem with external database
 ## Downloading the Plugin
 To download the plugin, find the [latest release](https://github.com/Makkuusen/TimingSystem/releases) and add the .jar file to your `/plugins` folder. If you were to start the server now, TimingSystem would not activate as you need to also [install the dependencies](#installing-dependencies).
 ## Installing Dependencies
