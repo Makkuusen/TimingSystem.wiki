@@ -1,7 +1,7 @@
 ## Welcome to the TimingSystem wiki!
 *Specific to v1.9* 
 ### For Everyone -> 
-- [Navigating TimeTrail Menu](https://github.com/Makkuusen/TimingSystem/wiki/Navigating-The-TT-Menu)
+- [Navigating Time Trial Menu](https://github.com/Makkuusen/TimingSystem/wiki/Navigating-The-TT-Menu)
 - [TT Sessions](https://github.com/Makkuusen/TimingSystem/wiki/TT-Sessions)
 ### For Track Builders -> 
 - [Creating a Boat Racing Track](https://github.com/Makkuusen/TimingSystem/wiki/Creating-a-Boat-Racing-Track) 
