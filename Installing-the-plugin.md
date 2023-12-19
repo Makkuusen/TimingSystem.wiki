@@ -10,9 +10,9 @@ TimingSystem has a few dependencies which are needed in order for TimingSystem t
 - [Paper server](https://papermc.io/) (*Spigot is not supported*)
 - MYSQL/MariaDB database (*[installation steps](#adding-a-database) later in the guide*)
 - [WorldEdit](https://dev.bukkit.org/projects/worldedit) **OR** [FastAsyncWorldEdit](https://www.spigotmc.org/resources/fastasyncworldedit.13932/) (FAWE RECOMMENDED)
-### Optional Plugins
-The following plugins are optional but recommended. TimingSystem utilises these for additional features.
-- [DecentHolograms](https://www.spigotmc.org/resources/decentholograms-1-8-1-20-1-papi-support-no-dependencies.96927/) **OR** [HolographicDisplays 3.0.0](https://dev.bukkit.org/projects/holographic-displays/files/4056176/download)
+### Optional Plugin
+The following plugin are optional but recommended. TimingSystem utilises this for additional features.
+- [DecentHolograms](https://www.spigotmc.org/resources/decentholograms-1-8-1-20-1-papi-support-no-dependencies.96927/)
 ## Adding a Database 
 Most Minecraft server hosts enable you to create a database for your server. The graphical design may be different per host, but the steps to create one are normally the same. 
 1. Locate where you can create a new database on your host, this is typically under a `Databases` tab.
