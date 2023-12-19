@@ -1,12 +1,14 @@
 # Creating a track
-To create a track, you must use the track create command.
+To create a track, you must use the track create command. _In this guide I will use `/te` and `/t` instead of `/trackedit` and `/track` as the acronyms are faster to type out._
 
-`/track create BOAT [TRACK NAME]`
+`/te create boat [TRACK NAME]`
 
-When running this command, your current position and rotation is set as the track spawn, and the item you are currently holding is set as the TT menu item. **If you are not holding an item, you will receive an error.** Both of these can be changed later on.
+When running this command, your current position and rotation is set as the track spawn, and the item you are currently holding is set as the TT menu item. _If you are not holding an item, it will give you a default one. Both of these can be changed later on._
+
+To edit a track, you need to select the track you want to edit. When you create a track the first time, it will automatically be selected for you. But if you want to continue edit it after a server restart, you can select any track by doing `/te select [TRACK NAME]`. To check which track you have selected you can do `/te` to display information about your currently selected track.
 
 # Creating regions
-After a track is created, you should start creating regions for it. Tracks in TimingSystem are built from different types of regions, and any mistake could lead to a poor driving experience. A track must consist of at least one start region and at least one checkpoint
+After a track is created, you should start creating regions for it. Tracks in TimingSystem are built from different types of regions. Be careful when creating these, as mistakes can lead to a poor driving experience. For a track to be usable it must consist of at least one start region and at least one checkpoint.
 
 ## Making a selection
 TimingSystem utilises WorldEdit selections to make it easier to set regions up. Simply do `//wand` and select a cuboid region with left/right click on the region corners. Poly selections are also supported.
@@ -24,115 +26,117 @@ The following regions are created using WorldEdit selections. Regions here marke
 
 Regions have an [INDEX] argument, that means that there can be multiple of the region. Including an index is optional for creating a region. You can remove a region by adding a `-` infront of the index number (eg. `-2` to remove the second region, `-all` to remove all of a specific region type).
 
-When a region is created, you can enable particles via `/track edit [TRACK]` to help you visualise the regions. Do `/track edit` to stop the particles from spawning.
-## Start Region *
-A StartRegion defines where a player's timer should start on a track. If no [EndRegion](#end-region) is defined, the StartRegion will also end the player's time. The position and rotation you are in when entering this command is saved as a player can be teleported there if they miss a checkpoint.
+When a region is created, you can enable particles via `/te view [TRACK]` to help you visualize the regions. Do `/te view` to toggle the particles on and off. If you don't specify a track it will toggle particles for your currently selected track. However if you do specify a different track, it will start showing particles and select the new track for you as well.
 
-`/track set startregion [TRACK] [INDEX]`
+## Start Region *
+A start region defines where a player's timer should start on a track. If no [end region](#end-region) is defined, the start region will also end the player's time. The position and rotation you are in when entering this command is saved as a player can be teleported there if they miss a checkpoint.
+
+`/te region start [INDEX]`
 ## Checkpoint Region *
 A player must pass all checkpoints of a track before they can finish. Checkpoints are used to prevent players from skipping parts of a track as well as for calculating time deltas for time trails and races. The position and rotation you are in when entering this command is saved as a player can be teleported there if they miss a checkpoint.
 
-`/track set checkpoint [TRACK] [INDEX]`
+`/te region checkpoint [INDEX]`
 ## End Region
-An EndRegion is used to finish a player's time on a track.
+An end region is used to finish a player's time on a track.
 
-`/track set endregion [TRACK] [INDEX]`
+`/te region end [INDEX]`
 
-⚠️ If the track is a circuit (it starts and ends in the same location) then an EndRegion must not be set.
+⚠️ If the track is a circuit (it starts and ends in the same location) then an `end region` must not be set.
 
 ## Pit Region
-A PitRegion defines where the player must drive to add a pit.
+A pit region defines where the player must drive to add a pit.
 
-`/track set pitregion [TRACK] [INDEX]`
-## InPit Region
-An InPitRegion is used to notify the race scoreboard that a player is currently in a pit.
+`/te region pit [INDEX]`
+## Inpit Region
+An inpit region is used to notify the race scoreboard that a player is currently in a pit.
 
-`/track set inpit [TRACK] [INDEX]`
+`/te region inpit [INDEX]`
 ### Reset Region
-A ResetRegion will teleport a player to their last checkpoint during a race, or the spawn location during a time trail. This is most useful for parts of a track that one could fall off of.
+A reset region will teleport a player to their last checkpoint during a race, or the spawn location during a time trail. This is most useful for parts of a track that one could fall off of.
 
-`/track set resetregion [TRACK] [INDEX]`
-## LagStart & LagEnd Regions
-The LagStart and LagEnd regions work together to reduce the risk of lagged times from being counted as a real time. Even though these are not required, it is recommended to set these up where possible. 
+`/te region reset [INDEX]`
+## Lagstart & Lagend Regions
+The lagstart and lagend regions work together to reduce the risk of lagged times from being counted as a real time. Even though these are not required, it is recommended to set these up where possible. 
 
-They should be set up so that a driver passes through the LagStart region and passes through the LagEnd region a tick (0.05s) after.
+They should be set up so that a driver passes through the lagstart region and passes through the lagend region a tick (0.05s) after.
 
-`/track set lagstart [TRACK] [INDEX]`
-`/track set lagend [TRACK] [INDEX]`
+`/te region lagstart [INDEX]`
+`/te region lagend [INDEX]`
 
 ***
 
 ⚠️ After setting up regions, be sure to [open](#track-open-state) the track when you're ready.
 
 # Track Locations
-When setting a track location, the track location takes your current position and rotation. These are visible under `/track edit [TRACK]`.
+When setting a track location, the track location takes your current position and rotation. These are visible under `/te view [TRACK]`.
 ## Track Spawn
 This is the location you teleport to after doing `/tt [TRACK]`. 
 
-`/track set spawn [TRACK]`
+`/te spawn`
 ## Leaderboard
 This is the location of the leaderboard. Multiple leaderboards can be set up by changing the index, but this may cause performance issues if overused.
 
-`/track set leaderboard [TRACK] [INDEX]`
+`/te location leaderboard [INDEX]`
 ## Grid 
 This is the location of grid spots, where players teleport to when a heat is loaded. 
 
-`/track set grid [TRACK] [INDEX]`
+`/te location grid [INDEX]`
 ## Qualification Grid
 These are optional, but if used, players will be teleported to one when a qualification heat is loaded.
 
-`/track set qualygrid [TRACK] [INDEX]`
+`/te location qualygrid [INDEX]`
 
 # Track Settings
 ## Track Name
 The name of the track is used in the `/tt` menu and `/tt [TRACK]`.
 
-`/track set name [OLDNAME] [NEWNAME]` 
+`/te name [NEWNAME]` 
 ## Track Owners
 The owners of a track will have their name displayed with the track in the track menus. 
 
-`/track set owner [TRACK] [PLAYER]` 
+`/te owner [PLAYER]` 
 ## Track Contributors
-Track contributors can have their name added to the track. No special permissions are granted to them. There may be multiple contributors per track.
+Track contributors can have their name added to the track. No special permissions are granted to them. There may be multiple contributors per track. All contributors can be added in the same command by adding the names with spaces between each other at the end of the command like below. Any contributor that already exist will instead be removed.
 
-`/track set contributors add [TRACK] [PLAYER]`
-`/track set contributors remove [TRACK] [PLAYER]`
-## Track Open State
-If a track is open, any player can teleport and drive on it, otherwise only admins can teleport to it. Admins can use `/track override` to drive on closed tracks with a timer.
+`/te contributors [PLAYER] [PLAYER] [PLAYER]`
+## Track Open/Close
+If a track is open, any player can teleport and drive on it, otherwise only admins can teleport to it. Admins can use `/track override` to drive on closed tracks with a timer. *By default a track is closed after creation.*
 
-`/track set open [true|false] [TRACK]` *Default Value = false*
-## Track Mode
-A track will either be in the `timetrial` or `race` mode. By default, a track is set to timetrail mode. Switching it to race mode will disallow players' timers from starting during timetrails
+`/te open` and `/te close`
+## Time Trial
+A track will either have time trial enabled or disabled. By default, it is enabled. Switching it to disabled will disallow players' timers from starting during time trials.
 
-`/track set mode [timetrail|race] [TRACK]` *Default Value = timetrail*
+`/te timetrial [enable|disable]` *Default Value = enable*
 
 ## OpenBoatUtils Mode
 A track can be set to have a boatutils mode. If the driver has the [OpenBoatUtils](https://github.com/o7Moon/OpenBoatUtils) mod, they will receive a new mode set by the track.
 
-`/track set boatutils [MODE] [TRACK]` *Default Value = vanilla*
+`/te boatutils [MODE]` *Default Value = vanilla*
 ## Finish Tp
 When a driver has finished a finals heat, they will be teleported to a finish tp location.
 
-To set a specific position teleport (eg. Podium): `/track set finishtp <position>`
+To set a specific position teleport (eg. Podium): `/te location finish_tp <position>`
 
-To set a teleport for non specific finishers (eg. Non-Podium): `/track set finishtp`
-## GUI Item
-In the `/tt` menu, each track has an associated item. When changing this, you must hold the item in your hand which you want to set the gui item as.
+To set a teleport for non specific finishers (eg. Non-Podium): `/te location finish_tp_all`
+## Item
+In the `/tt` menu, each track has an associated item. When changing this, you must hold the item in your hand which you want to set the item as.
 
-`/track set gui [TRACK]`
+`/te item`
 ## Track Weight
 Tracks with higher weights will appear at the start of the tt menu. 
 
-`/track set weight [TRACK] [WEIGHT]` *Default Value = 100*
+`/te weight [WEIGHT]` *Default Value = 100*
 
 ## Track Tags
-Tags are used by the Track Menu to filter tracks.
+Tags are used by the Track Menu to filter tracks. You can add multiple tags at once. Adding a tag that already exists on the track will remove it instead.
 
-`/track set tag [TRACK] [+|-] [TAG]`
+`/te tag [TAG] [TAG] [TAG]`
 
 ## Track Options
-Learn about track options [here](https://github.com/Makkuusen/TimingSystem/wiki/Track-Options)
+Track can have certain option active that will change behavior of the track during time trials. Learn more about track options [here](https://github.com/Makkuusen/TimingSystem/wiki/Track-Options)
+
+`/te option [OPTION] [OPTION] [OPTION]`
 
 ***
 
-> This is a slightly outdated [video](https://youtu.be/FAjePtiJvEM) if you need some help. Otherwise you can ask for [support](https://discord.boatlabs.net/) in the BoatLabs discord server.
+> If you need some help. Otherwise you can ask for [support](https://discord.boatlabs.net/) in the BoatLabs discord server.
