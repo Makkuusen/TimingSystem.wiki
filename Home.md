@@ -1,5 +1,5 @@
 ## Welcome to the TimingSystem wiki!
-*Specific to v1.9* 
+*Specific to version 2.0* 
 ### For Everyone -> 
 - [Navigating Time Trial Menu](https://github.com/Makkuusen/TimingSystem/wiki/Navigating-The-TT-Menu)
 - [TT Sessions](https://github.com/Makkuusen/TimingSystem/wiki/TT-Sessions)
