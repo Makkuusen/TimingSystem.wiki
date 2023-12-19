@@ -7,7 +7,7 @@
 - [Creating a Boat Racing Track](https://github.com/Makkuusen/TimingSystem/wiki/Creating-a-Boat-Racing-Track) 
 - [Track Options](https://github.com/Makkuusen/TimingSystem/wiki/Track-Options)
 ### For Server Admins -> 
-- [Easy installation of TimingSystem]
+- [Easy installation of TimingSystem](https://github.com/Makkuusen/TimingSystem/wiki/Easy-installation-of-the-plugin)
 - [Advanced installation of TimingSystem](https://github.com/Makkuusen/TimingSystem/wiki/Advanced-installation-of-the-plugin)
 - [TimingSystem Permissions](https://github.com/Makkuusen/TimingSystem/wiki/Permissions)
 - [Running Events and Races](https://github.com/Makkuusen/TimingSystem/wiki/Running-Events)
