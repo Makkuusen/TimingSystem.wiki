@@ -122,7 +122,7 @@ timingsystem.heat.set.pits
 timingsystem.heat.set.startdelay
 timingsystem.heat.set.timelimit
 timingsystem.heat.set.maxdrivers
-timingsystem.heat.set.setdriverposition
+timingsystem.heat.set.driverposition
 timingsystem.heat.set.reversegrid
 timingsystem.heat.sort.tt
 timingsystem.heat.sort.random
