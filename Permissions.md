@@ -74,6 +74,7 @@ timingsystem.track.updateleaderboards
 timingsystem.trackedit.delete.track
 timingsystem.trackedit.move
 timingsystem.trackedit.open
+timingsystem.trackedit.close
 timingsystem.trackedit.timetrial
 timingsystem.trackedit.weight
 timingsystem.trackedit.tag
