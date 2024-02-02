@@ -48,6 +48,7 @@ timingsystem.track.view.locations
 timingsystem.trackedit.info
 timingsystem.trackedit.create
 timingsystem.trackedit.view
+timingsystem.trackedit.select
 timingsystem.trackedit.options
 timingsystem.trackedit.boatutilsmode
 timingsystem.trackedit.name
